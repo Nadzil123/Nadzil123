@@ -10,26 +10,11 @@ Official development happens at:
 
 ---
 
-## 🚀 Nolqu Ecosystem
+## 🚀 NolQu Ecosystem
 
-The **Nolqu ecosystem** is designed to provide everything needed to build software using Nolqu.
+The **NolQu ecosystem** is xxx.
 
-### Core
-
-- **NolquLang** — The programming language
-- **Nolqu VM** — Bytecode virtual machine
-- **Nolqu Compiler** — Compiles Nolqu code
-
-### Tools
-
-- **Nolqu CLI** — Command line tools
-- **Nolqu Playground** — Online code runner
-- **Nolqu Formatter** — Code formatting tools
-
-### Libraries
-
-- **Nolqu Standard Library**
-- **Nolqu Modules**
+### XXX
 
 ### Documentation
 
