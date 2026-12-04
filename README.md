@@ -1,140 +1,117 @@
-👋 Hi, I'm Nadzil
+# 👋 Hi, I'm Nadzil
 
-Programming Language Developer | Compiler Engineering | Systems Programming
+**Programming Language Developer | Compiler Engineering | Systems Programming**
 
-I'm the creator of NolQu-L, an experimental systems programming language focused on simplicity, readability, explicit safety, and transparent machine-level control.
+I'm the creator and maintainer of the **NolQu Ecosystem** and the creator of **NolQu-L**, an experimental systems programming language developed within that ecosystem.
 
-My long-term goal is to build a programming language that combines ordinary systems programming and optional assembly-level control in one language, without forcing programmers to deal with machine-level complexity when they don't need it.
+I enjoy exploring how software works—from readable high-level code down to machine instructions—and building technology around that understanding.
 
----
-
-🚀 My Main Project — NolQu-L
-
-NolQu-L (NolQu-Lang) is an experimental systems programming language guided by the Nine Pillars of NolQu-L.
-
-Its philosophy includes:
-
-- Simplicity — Avoid unnecessary complexity.
-- Readability — Make code clear and understandable.
-- Close to the Machine — Keep machine behavior and costs visible.
-- Complex Inside, Simple Outside — Let the compiler handle complexity where possible.
-- NolQu-L Safety — Build explicit memory and resource safety.
-- Clear Diagnostics — Make errors understandable and actionable.
-- Test Before Merge — Verify changes before integration.
-- Stability Without Blocking Evolution — Preserve compatibility without preventing necessary improvements.
-- Impact-Driven Optimization — Optimize based on measurable benefits.
-
-⚙️ Two Programming Paths, One Language
-
-NolQu-L is designed to support two complementary approaches:
-
-Systems Programming
-
-- Readable and straightforward syntax
-- High-level abstractions where appropriate
-- Safety-oriented language design
-- General-purpose and systems software development
-
-Assembly-Level Systems Programming
-
-- Explicit low-level operations
-- Memory and machine-level control
-- Target-specific capabilities
-- Transparent hardware and runtime behavior
-
-Both paths are intended to share one language and type system.
-
-«Readable by default. Close to the machine when needed.»
+> **NolQu — Quality built on a strong foundation.**
 
 ---
 
-🏗️ Compiler & Bootstrap Development
+## 🌐 NolQu Ecosystem
 
-Unlike my earlier interpreter-based language project, NolQu-L now follows a canonical bootstrap architecture beginning at the machine level.
+**NolQu is a technology ecosystem, not a single project.** Its long-term vision brings together programming languages, compilers, system software, developer tools, and libraries while allowing each project to serve its own purpose.
 
-Implemented Foundations
+The ecosystem is **under development**. The technologies listed in its broader vision are goals, not all completed products.
 
-- ✅ Machine-Level Foundation
-- ✅ Stage 0
-- ✅ Bootstrap Compiler (B0)
-- ✅ Experimental Core Compiler (C0.40)
-
-Long-Term Milestones
-
-- 🔧 Full NolQu-L Compiler
-- 🔧 Full NolQu-L Safety
-- 🔧 Self-Hosting Compiler
-- 🔧 Verified Compiler
-
-The experimental canonical compiler already supports a bounded subset of NolQu-L and can generate native Linux x86-64 ELF executables.
-
-Development emphasizes deterministic output, source-to-machine traceability, compiler correctness, and regression testing.
-
-Full Compiler, complete safety modes, and self-hosting remain development goals.
-
-🛡️ NolQu-L Safety
-
-NolQu-L Safety is being designed around three complementary modes:
-
-- Balanced — Default balance of safety, flexibility, and performance.
-- Safe — Maximum available safety verification.
-- Unsafe — Explicit low-level control with programmer responsibility.
-
-Experimental "unsafe" blocks are already supported in canonical Core, while the complete safety model remains under development.
-
-Repository: https://github.com/NolQuDev/NolQu-L
+**Official development:** [NolQuDev](https://github.com/NolQuDev)
 
 ---
 
-📜 My Development Journey
+## 🚀 Main Language Project — NolQu-L
 
-My programming-language journey began with Nolqu, an earlier C/C++-based interpreter and bytecode virtual machine project.
+**[NolQu-L](https://github.com/NolQuDev/NolQu-L)** is an experimental systems programming language guided by the **Nine Pillars of NolQu-L**.
 
-As my understanding of compiler construction and low-level programming grew, the project evolved through NolquASM and was eventually redesigned into NolQu-L.
+It aims to offer two complementary programming paths within one language:
 
-Today, I'm exploring how to build a programming language from machine-level foundations toward a complete, self-hosting compiler.
+- **Systems Programming:** readable, straightforward code and practical abstractions for everyday systems work.
+- **Assembly-Level Systems Programming:** optional explicit, target-specific machine control when low-level work calls for it.
 
-It's a long-term engineering project, and there's still a lot to learn and build.
+The two paths are designed to share a language and type system; they are **not** separate languages. Full assembly-level facilities are a **long-term design target**.
+
+> **Readable by default. Close to the machine when needed.**
+
+### 🧭 Nine Pillars
+
+1. **Simplicity** — Avoid unnecessary complexity.
+2. **Readability** — Make intent and program flow clear.
+3. **Close to the Machine** — Keep machine behavior and costs understandable.
+4. **Complex Inside, Simple Outside** — Let the implementation carry avoidable complexity.
+5. **NolQu-L Safety** — Pursue explicit memory and resource safety.
+6. **Clear Error Handling** — Provide actionable diagnostics.
+7. **Test Before Merge** — Verify changes and protect against regressions.
+8. **Stability Without Blocking Evolution** — Preserve compatibility without freezing bad decisions.
+9. **Impact-Driven Optimization** — Measure benefits before adding complexity.
+
+### 🏗️ Compiler and Bootstrap
+
+The canonical compiler bootstrap is designed to grow from auditable **Linux x86-64 machine bytes**, without using an external host-language compiler as a hidden canonical stage.
+
+| Milestone | Status |
+| --- | --- |
+| Machine-Level Foundation | ✅ Implemented |
+| Stage 0 | ✅ Implemented |
+| Bootstrap Compiler (B0) | ✅ Implemented |
+| Core Compiler (C0.40) | 🧪 Experimental subset |
+| Full NolQu-L Compiler | 🚧 Planned |
+| Self-Hosting Compiler | 🚧 Not yet achieved |
+| Verified Compiler | 🚧 Long-term goal |
+
+The C0.40 frontend/backend can compile a bounded subset into native **Linux x86-64 ELF** executables. It includes functions, control flow, checked integer and byte operations, basic I/O, and experimental `unsafe` blocks for specific native operations.
+
+### 🛡️ NolQu-L Safety
+
+NolQu-L Safety is designed around three modes:
+
+- **Balanced** — Intended default, balancing safety, flexibility, and performance.
+- **Safe** — Intended to maximize available safety verification.
+- **Unsafe** — Intended for explicitly bounded low-level responsibilities.
+
+**Current status:** experimental `unsafe` blocks exist in canonical Core; the complete three-mode safety model, ownership/lifetime checking, and Full Compiler are **not yet implemented**.
+
+**Project repository:** https://github.com/NolQuDev/NolQu-L
 
 ---
 
-🧠 Interests
+## 📜 Development Journey
 
-- Programming language design
-- Compiler engineering
+My programming-language journey began with **Nolqu**, an earlier C/C++-based interpreter and bytecode-VM project. The work evolved through **NolquASM** into the redesigned **NolQu-L** language and its machine-level bootstrap approach.
+
+This is a long-term engineering effort. I'm exploring not just how to make a language execute code, but how to make its compiler understandable, testable, reproducible, and trustworthy.
+
+---
+
+## 🧠 Interests
+
+- Programming language design and compiler engineering
 - Assembly and machine-level programming
-- Systems programming
-- Operating systems and runtime development
-- Memory safety and software security
-- Software architecture
-- Virtual machines
+- Systems programming, operating systems, and runtimes
+- Software security and memory safety
+- Software architecture and virtual machines
 - Game development
 - Minecraft modding
 - Roblox game scripting
 
 ---
 
-📊 GitHub Stats
+## 📊 GitHub Stats
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Nadzil123&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nadzil123&show_icons=true&theme=tokyonight)
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Nadzil123&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nadzil123&layout=compact&theme=tokyonight)
 
 ---
 
-🌐 Links
+## 🌐 Links
 
-NolQuDev Organization
-https://github.com/NolQuDev
-
-NolQu-L — Main Project
-https://github.com/NolQuDev/NolQu-L
-
-Personal GitHub
-https://github.com/Nadzil123
+- **NolQuDev Organization:** https://github.com/NolQuDev
+- **NolQu-L Main Project:** https://github.com/NolQuDev/NolQu-L
+- **Personal GitHub:** https://github.com/Nadzil123
 
 ---
 
 ⭐ Thanks for visiting my profile!
 
-Building a programming language from the machine level, one verified step at a time.
+*Building technology from a strong foundation, one verified step at a time.*
