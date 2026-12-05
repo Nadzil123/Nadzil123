@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Nadzil
 
-**Programming Language Developer | Compiler Engineering | Systems Programming**
+**Developer | Programming Languages, Games, Applications, AI & Low-Level Systems**
 
 I'm the creator and maintainer of the **NolQu Ecosystem** and the creator of **NolQu-L**, an experimental systems programming language developed within that ecosystem.
 
-I enjoy exploring how software works—from readable high-level code down to machine instructions—and building technology around that understanding.
+I enjoy exploring how software works—from readable high-level code down to machine instructions—and turning ideas into projects. Beyond compilers, I love creating **games on Roblox and other platforms**, building **applications**, exploring **artificial intelligence (AI)**, working with **routing and driver development**, and **modding Minecraft and other games or software**. My personal interests go beyond the projects maintained under NolQuDev.
 
 > **NolQu — Quality built on a strong foundation.**
 
@@ -83,6 +83,20 @@ This is a long-term engineering effort. I'm exploring not just how to make a lan
 
 ---
 
+## 🎮 What I Enjoy Building & Exploring
+
+NolQu-L is an important project to me, but **my personal GitHub is not limited to NolQuDev or the NolQu Ecosystem**. I enjoy exploring different areas of software and technology, including:
+
+- **Game development** — creating games in **Roblox** and on other platforms.
+- **Game and software modding** — experimenting with **Minecraft mods** and modifications for other games and software.
+- **Application development** — building apps, utilities, and useful software.
+- **Artificial intelligence (AI)** — learning, experimenting, and creating AI-related projects.
+- **Routing** — exploring routing-related technologies and projects.
+- **Driver development** — learning about device drivers, hardware interfaces, and operating-system internals.
+- **Systems and low-level programming** — understanding how software works close to the hardware.
+
+These are **my personal interests and projects**, not a list of finished or officially released NolQu products.
+
 ## 🧠 Interests
 
 - Programming language design and compiler engineering
@@ -90,9 +104,13 @@ This is a long-term engineering effort. I'm exploring not just how to make a lan
 - Systems programming, operating systems, and runtimes
 - Software security and memory safety
 - Software architecture and virtual machines
-- Game development
-- Minecraft modding
-- Roblox game scripting
+- Game development (Roblox and beyond)
+- Application development
+- Artificial intelligence and AI experimentation
+- Routing
+- Device drivers, kernel internals, and hardware interfaces
+- Minecraft and other game/software modding
+- Roblox scripting and game tools
 
 ---
 
