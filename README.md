@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Nadzil
 
-**Developer | Programming Languages, Games, Applications, AI & Low-Level Systems**
+**Developer | Programming Languages, Games, Applications, AI, Porting & Low-Level Systems**
 
 I'm the creator and maintainer of the **NolQu Ecosystem** and the creator of **NolQu-L**, an experimental systems programming language developed within that ecosystem.
 
-I enjoy exploring how software works—from readable high-level code down to machine instructions—and turning ideas into projects. Beyond compilers, I love creating **games on Roblox and other platforms**, building **applications**, exploring **artificial intelligence (AI)**, working with **routing and driver development**, and **modding Minecraft and other games or software**. My personal interests go beyond the projects maintained under NolQuDev.
+I enjoy exploring how software works—from readable high-level code down to machine instructions—and turning ideas into projects. Beyond compilers, I love creating **games on Roblox and other platforms**, building **applications**, exploring **artificial intelligence (AI)**, exploring **software porting, rewriting, source-to-source compilation, and driver development**, and **modding Minecraft and other games or software**. My personal interests go beyond the projects maintained under NolQuDev.
 
 > **NolQu — Quality built on a strong foundation.**
 
@@ -91,7 +91,8 @@ NolQu-L is an important project to me, but **my personal GitHub is not limited t
 - **Game and software modding** — experimenting with **Minecraft mods** and modifications for other games and software.
 - **Application development** — building apps, utilities, and useful software.
 - **Artificial intelligence (AI)** — learning, experimenting, and creating AI-related projects.
-- **Routing** — exploring routing-related technologies and projects.
+- **Software porting and rewriting** — manually adapting or reimplementing software across languages and platforms, not limited to C.
+- **Source-to-source compilation (transpiling)** — experimenting with tools that translate code automatically from one programming language to another.
 - **Driver development** — learning about device drivers, hardware interfaces, and operating-system internals.
 - **Systems and low-level programming** — understanding how software works close to the hardware.
 
@@ -107,7 +108,8 @@ These are **my personal interests and projects**, not a list of finished or offi
 - Game development (Roblox and beyond)
 - Application development
 - Artificial intelligence and AI experimentation
-- Routing
+- Cross-language software porting and rewriting
+- Transpilers and source-to-source compilers
 - Device drivers, kernel internals, and hardware interfaces
 - Minecraft and other game/software modding
 - Roblox scripting and game tools
